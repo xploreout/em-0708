@@ -117,14 +117,26 @@ export const upcomingEvents: Event[] = [
   },
   {
     id: 12,
-    title: 'November Baptism',
-    date: 'November 29',
+    title: 'Good News in Light & Shadow',
+    date: 'December 20',
     time: '11:00am – 12:30pm',
     location: 'SDA Church, Duluth, GA',
     mapUrl:
       'https://www.google.com/maps/search/?api=1&query=2965+Duluth+Hwy+Duluth+GA+30096',
     description:
-      'Join us as we celebrate those publicly declaring their faith in Jesus through baptism. Please contact us if you have any questions or are interested in being baptized.',
-    image: './images/water.jpg',
+      'Join us this Christmas season as we celebrate the good news of Jesus’ birth. Bring your family and friends—everyone is welcome!',
+    image: './images/xmas.JPG',
+  },
+  {
+    id: 13,
+    title: 'Chinese New Year Celebration',
+    date: 'February 14',
+    time: 'TBD',
+    location: 'SDA Church, Duluth, GA',
+    mapUrl:
+      'https://www.google.com/maps/search/?api=1&query=2965+Duluth+Hwy+Duluth+GA+30096',
+    description:
+      'Celebrate the Lunar New Year with us! Join us for delicious food, creative and fun performances, and much more. Bring your family and friends—everyone is welcome. Stay tuned for more details!',
+    image: './images/cny-lanterns.jpg',
   },
 ]
