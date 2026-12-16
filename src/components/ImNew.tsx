@@ -1,12 +1,5 @@
-import NewcomerForm from './NewcomerForm'
 import { useLang } from '../context/LanguageContext'
 import { t, tx } from '../i18n/translations'
-
-const scrollToForm = () => {
-  document
-    .getElementById('newcomer-form')
-    ?.scrollIntoView({ behavior: 'smooth' })
-}
 
 const ImNew = () => {
   const { lang } = useLang()
@@ -58,19 +51,9 @@ const ImNew = () => {
           </p>
           <p className='text-stone-500 leading-relaxed'>
             {tx(t.imNew.expect4Pre, lang)}{' '}
-            <button
-              onClick={scrollToForm}
-              className='text-sky-400 hover:text-sky-500 italic transition-colors duration-200'
-            >
-              {tx(t.imNew.joinUs, lang)}
-            </button>{' '}
+            {tx(t.imNew.joinUs, lang)}{' '}
             {tx(t.imNew.expect4Mid, lang)}{' '}
-            <button
-              onClick={scrollToForm}
-              className='text-sky-400 hover:text-sky-500 italic transition-colors duration-200'
-            >
-              {tx(t.imNew.connect, lang)}
-            </button>
+            {tx(t.imNew.connect, lang)}
             .
           </p>
         </div>
@@ -84,16 +67,10 @@ const ImNew = () => {
           </p>
           <p className='text-stone-500 leading-relaxed'>
             {tx(t.imNew.friday2Pre, lang)}{' '}
-            <button
-              onClick={scrollToForm}
-              className='text-sky-400 hover:text-sky-500 italic transition-colors duration-200'
-            >
-              {tx(t.imNew.comeVisit, lang)}
-            </button>
+            {tx(t.imNew.comeVisit, lang)}
             .
           </p>
         </div>
-        <NewcomerForm />
       </div>
     </div>
   )
